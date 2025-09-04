@@ -227,6 +227,14 @@ const INPUTS = [
 			ValueInput,
 		],
 	},
+	{
+		label: 'Restart Audio Engine',
+		value: 'vm-restart',
+		icon: 'sync',
+		fontIcon: 'fas',
+		color: '#171A21',
+		input: [],
+	},
 ];
 
 /**
