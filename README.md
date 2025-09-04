@@ -8,6 +8,7 @@ Based on [ChewbaccaCookie](https://github.com/ChewbaccaCookie)'s [voicemeeter-co
 + Toggle Strip/Bus Parameter
 + Increase Strip/Bus Parameter
 + Decrease Strip/Bus Parameter
+ + Restart Audio Engine (requests Voicemeeter Command.Restart)
 
 ## Build Instruction
 - Clone this repository in Users/%USER%/deckboard/extensions directory.

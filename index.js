@@ -80,6 +80,13 @@ class VoicemeeterControl extends Extension {
 
 		try {
 			switch (action) {
+				case 'vm-restart':
+					// Request to restart audio engine according to Voicemeeter Remote API
+					// Typical use in API: Command.Restart = 1;
+					if (this.vm && this.vm.isConnected && typeof this.vm.setOption === 'function') {
+						await this.vm.setOption('Command.Restart=1;');
+					}
+					break;
 				case 'vm-set-strip':
 					this.vm.setStripParameter(number, param, value);
 					break;
